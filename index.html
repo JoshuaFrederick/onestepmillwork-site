@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Step Millwork</title>
+<meta name="claude:search" content="A single-page website for an independent door and millwork consulting and sourcing firm. Visitors scroll through a hero, services, a procurement diagram showing how the consultant sits between a builder and competing suppliers, a founder section and a contact form. Walnut brown and warm ivory palette with a classic serif, like a professional services firm's landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" aria-label="One Step Millwork, back to top"><img src="logo-small-use-walnut.svg" alt="One Step Millwork"></a>
+    <nav aria-label="Main">
+      <a href="#services">Our Services</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <p class="label">Step beyond the traditional sales process</p>
+      <h1 id="h-hero">We don't sell millwork. We help you buy it better.</h1>
+      <p class="lead">Millwork expertise. Independent sourcing. Your interests first.</p>
+      <p class="body">One Step Millwork helps commercial builders and developers reduce the cost and complexity of sourcing doors, mouldings and custom millwork, with an independent consultant working on your side of the process.</p>
+      <div class="btns">
+        <a class="btn solid" href="#contact">Discuss Your Project</a>
+        <a class="btn line" href="#approach">Discover the One Step Difference</a>
+      </div>
+      <svg class="step" viewBox="0 0 180 28" aria-hidden="true"><path d="M0 6.5H86V21.5H180" fill="none" stroke="#5C3A21" stroke-width="1.5"/></svg>
+    </div>
+
+    <figure class="sheet" style="margin:0">
+      <svg viewBox="0 0 560 420" role="img" aria-label="Line drawing of a door elevation with dimensions and part of a door schedule">
+        <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#EFE9E1" stroke-width="1"/></pattern></defs>
+        <rect width="560" height="420" fill="url(#grid)"/>
+        <g fill="none" stroke="#5C3A21" stroke-width="1.5">
+          <!-- casing and door -->
+          <rect x="60" y="48" width="150" height="300"/>
+          <rect x="72" y="60" width="126" height="288"/>
+          <rect x="88" y="78" width="94" height="110" stroke-width="1"/>
+          <rect x="88" y="206" width="94" height="124" stroke-width="1"/>
+          <circle cx="186" cy="214" r="4" stroke-width="1.2"/>
+          <path d="M74 98h4M74 204h4M74 310h4" stroke-width="3"/>
+        </g>
+        <g stroke="#6B635B" stroke-width="1" fill="none">
+          <path d="M72 372V360M198 372V360M72 366H198"/>
+          <path d="M72 362l5 4-5 4M198 362l-5 4 5 4" stroke-width="0"/>
+          <path d="M228 60H240M228 348H240M234 60V348"/>
+          <path d="M38 48H50M38 348H50" />
+        </g>
+        <g fill="#6B635B">
+          <path d="M72 366l8-3v6zM198 366l-8-3v6zM234 60l-3 8h6zM234 348l-3-8h6z"/>
+        </g>
+        <g font-family="Jost,Arial,sans-serif" font-size="13" fill="#1E1C1A">
+          <text x="135" y="392" text-anchor="middle">3'-0"</text>
+          <text x="248" y="208">7'-0"</text>
+          <text x="60" y="30" fill="#5C3A21" font-weight="500" letter-spacing="1.5">ELEVATION · TYPE A</text>
+        </g>
+        <!-- plan swing: wall 290-540, door centered at x=415 -->
+        <g stroke="#5C3A21" stroke-width="1.2" fill="#CDBFB2">
+          <path d="M290 338H353V358H290Z"/>
+          <path d="M477 338H540V358H477Z"/>
+        </g>
+        <path d="M290 338V358M540 338V358" stroke="#fff" stroke-width="2"/>
+        <g transform="translate(35 0)">
+          <g stroke="#5C3A21" stroke-width="1.2" fill="#fff">
+            <path d="M314 334H330V340H334V356H330V362H314Z"/>
+            <path d="M446 334H430V340H426V356H430V362H446Z"/>
+            <path d="M334 248H340V340H334Z"/>
+          </g>
+          <path d="M334 248A92 92 0 0 1 426 340" fill="none" stroke="#6B635B" stroke-width="1"/>
+          <rect x="366" y="335" width="28" height="26" fill="#fff" stroke="#1E1C1A" stroke-width="1"/>
+          <text x="380" y="353.5" font-family="Jost,Arial,sans-serif" font-size="15" fill="#1E1C1A" text-anchor="middle">E</text>
+        </g>
+        <text x="415" y="392" font-family="Jost,Arial,sans-serif" font-size="12" fill="#6B635B" text-anchor="middle">PLAN · SWING</text>
+        <!-- schedule -->
+        <g font-family="Jost,Arial,sans-serif" font-size="12" fill="#1E1C1A">
+          <text x="300" y="30" fill="#5C3A21" font-weight="500" letter-spacing="1.5">DOOR SCHEDULE</text>
+          <rect x="300" y="44" width="230" height="150" fill="#fff" stroke="#CDBFB2"/>
+          <path d="M300 70H530M300 96H530M300 122H530M300 148H530M300 174H530M346 44V194M440 44V194" stroke="#CDBFB2"/>
+          <g fill="#6B635B" font-weight="500"><text x="308" y="62">MARK</text><text x="354" y="62">SIZE</text><text x="448" y="62">TYPE</text></g>
+          <text x="308" y="88">101</text><text x="354" y="88">3'-0" × 7'-0"</text><text x="448" y="88">A</text>
+          <text x="308" y="114">102</text><text x="354" y="114">2'-8" × 7'-0"</text><text x="448" y="114">B</text>
+          <text x="308" y="140">103</text><text x="354" y="140">3'-0" × 7'-0"</text><text x="448" y="140">A · ADA</text>
+          <text x="308" y="166">104</text><text x="354" y="166">2'-6" × 6'-8"</text><text x="448" y="166">C</text>
+          <text x="308" y="190" fill="#8A7F75">…</text>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="h-services">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="label">Our Services</p><h2 id="h-services">Expertise from planning through installation.</h2></div>
+      <p>Practical millwork knowledge combined with independent sourcing, so builders and developers can make better-informed decisions at every stage of a project.</p>
+    </div>
+    <div class="services">
+      <div><h3>Expert takeoffs</h3><p>Detailed, experience-driven review of architectural plans, door schedules, quantities and product requirements.</p></div>
+      <div><h3>Competitive sourcing</h3><p>One consistent bid package and comparable quotations from multiple qualified suppliers, evaluated on pricing, quality and delivery capability.</p></div>
+      <div><h3>Cost optimization</h3><p>Practical product selection, package optimization and negotiated supplier pricing to help reduce overall procurement costs.</p></div>
+      <div><h3>Construction support</h3><p>Continued help with delivery follow-up, documentation and installation-related questions and issues.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="approach" class="ivory" aria-labelledby="h-approach">
+  <div class="wrap">
+    <div class="diff-top">
+      <div>
+        <p class="label">Our Approach</p>
+        <h2 id="h-approach">A fundamentally different approach.</h2>
+        <p class="sub">We work for you, not your suppliers.</p>
+      </div>
+      <div>
+        <p>Traditional millwork sales representatives work for the suppliers they represent. One Step Millwork works for its clients, bringing independent technical expertise and competitive sourcing to the procurement process.</p>
+        <p>By doing much of the work traditionally handled by commissioned sales representatives, we help reduce selling costs. Decades of industry experience, established supplier relationships and comparable bids help secure favorable pricing.</p>
+        <p style="margin:0">You purchase materials directly from the suppliers you select. We are paid only by our clients, for consulting. Our interests are aligned with yours.</p>
+      </div>
+    </div>
+
+    <figure class="diagram" style="margin:0">
+      <!-- wide version -->
+      <svg class="wide" viewBox="0 0 1000 470" role="img" aria-labelledby="dg-t dg-d">
+        <title id="dg-t">How a One Step project works</title>
+        <desc id="dg-d">One Step Millwork sits between the developer or builder and three qualified suppliers. Requirements, recommendations and project support pass between the client and One Step. A common bid package and quotations pass between One Step and each supplier. A separate dashed path runs directly from the client to the selected supplier for the purchase order and material payment, bypassing One Step.</desc>
+        <defs>
+          <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5C3A21"/></marker>
+          <marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1E1C1A"/></marker>
+        </defs>
+        <g font-family="Jost,Arial,sans-serif">
+          <!-- client -->
+          <rect x="20" y="150" width="210" height="92" fill="#F7F4EE" stroke="#CDBFB2"/>
+          <text x="125" y="192" text-anchor="middle" font-size="19" font-weight="500" fill="#1E1C1A">Developer / Builder</text>
+          <text x="125" y="218" text-anchor="middle" font-size="14" fill="#6B635B">The client</text>
+          <!-- one step -->
+          <rect x="390" y="140" width="230" height="112" fill="#5C3A21"/>
+          <text x="505" y="186" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="25" font-weight="600" fill="#F7F4EE">One Step Millwork</text>
+          <text x="505" y="212" text-anchor="middle" font-size="13" fill="#F7F4EE">Independent consulting</text>
+          <text x="505" y="230" text-anchor="middle" font-size="13" fill="#F7F4EE">and sourcing</text>
+          <!-- suppliers -->
+          <rect x="780" y="20" width="200" height="66" fill="#fff" stroke="#CDBFB2"/>
+          <text x="880" y="59" text-anchor="middle" font-size="16" fill="#1E1C1A">Qualified supplier A</text>
+          <rect x="780" y="163" width="200" height="66" fill="#fff" stroke="#CDBFB2"/>
+          <text x="880" y="202" text-anchor="middle" font-size="16" fill="#1E1C1A">Qualified supplier B</text>
+          <rect x="780" y="306" width="200" height="66" fill="#fff" stroke="#1E1C1A" stroke-width="1.5"/>
+          <text x="880" y="335" text-anchor="middle" font-size="16" fill="#1E1C1A">Qualified supplier C</text>
+          <text x="880" y="356" text-anchor="middle" font-size="13" font-weight="500" fill="#1E1C1A">Selected</text>
+          <!-- consulting flows -->
+          <g stroke="#5C3A21" stroke-width="1.5" fill="none" marker-start="url(#aw)" marker-end="url(#aw)">
+            <path d="M236 196H384"/>
+            <path d="M626 170L774 60"/>
+            <path d="M626 196H774"/>
+            <path d="M626 222L774 332"/>
+          </g>
+          <g font-size="13" fill="#5C3A21">
+            <text x="310" y="168" text-anchor="middle">Requirements,</text>
+            <text x="310" y="184" text-anchor="middle">recommendations</text>
+            <text x="310" y="222" text-anchor="middle">Project support</text>
+            <text x="700" y="186" text-anchor="middle">Common bid package</text>
+            <text x="700" y="216" text-anchor="middle">Quotations</text>
+          </g>
+          <!-- transaction path -->
+          <path d="M125 248V420H880V378" fill="none" stroke="#1E1C1A" stroke-width="1.5" stroke-dasharray="7 5" marker-end="url(#ai)"/>
+          <rect x="300" y="408" width="410" height="26" fill="#F7F4EE"/>
+          <text x="505" y="426" text-anchor="middle" font-size="14" font-weight="500" fill="#1E1C1A">Purchase order and material payment (selected supplier only)</text>
+        </g>
+      </svg>
+
+      <!-- tall version for phones -->
+      <svg class="tall" viewBox="0 0 360 600" role="img" aria-labelledby="dt-t dt-d">
+        <title id="dt-t">How a One Step project works</title>
+        <desc id="dt-d">The developer or builder is at the top, One Step Millwork in the middle and three qualified suppliers at the bottom. Requirements and support flow between the client and One Step; the bid package and quotations flow between One Step and each supplier. A dashed path runs from the client directly to the selected supplier for the purchase order and material payment, bypassing One Step.</desc>
+        <defs>
+          <marker id="aw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5C3A21"/></marker>
+          <marker id="ai2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1E1C1A"/></marker>
+        </defs>
+        <g font-family="Jost,Arial,sans-serif">
+          <rect x="70" y="10" width="270" height="70" fill="#F7F4EE" stroke="#CDBFB2"/>
+          <text x="205" y="42" text-anchor="middle" font-size="18" font-weight="500" fill="#1E1C1A">Developer / Builder</text>
+          <text x="205" y="64" text-anchor="middle" font-size="14" fill="#6B635B">The client</text>
+
+          <path d="M205 86V196" stroke="#5C3A21" stroke-width="1.5" marker-start="url(#aw2)" marker-end="url(#aw2)"/>
+          <text x="215" y="128" font-size="13" fill="#5C3A21">Requirements,</text>
+          <text x="215" y="145" font-size="13" fill="#5C3A21">recommendations,</text>
+          <text x="215" y="162" font-size="13" fill="#5C3A21">project support</text>
+
+          <rect x="70" y="202" width="270" height="92" fill="#5C3A21"/>
+          <text x="205" y="242" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="25" font-weight="600" fill="#F7F4EE">One Step Millwork</text>
+          <text x="205" y="268" text-anchor="middle" font-size="13" fill="#F7F4EE">Independent consulting and sourcing</text>
+
+          <g stroke="#5C3A21" stroke-width="1.5" fill="none" marker-start="url(#aw2)" marker-end="url(#aw2)">
+            <path d="M150 300L115 410"/><path d="M205 300V410"/><path d="M260 300L295 410"/>
+          </g>
+          <text x="215" y="342" font-size="13" fill="#5C3A21">Bid package</text>
+          <text x="215" y="359" font-size="13" fill="#5C3A21">and quotations</text>
+
+          <rect x="70" y="416" width="86" height="64" fill="#fff" stroke="#CDBFB2"/>
+          <text x="113" y="444" text-anchor="middle" font-size="13" fill="#1E1C1A">Supplier</text><text x="113" y="462" text-anchor="middle" font-size="13" fill="#1E1C1A">A</text>
+          <rect x="162" y="416" width="86" height="64" fill="#fff" stroke="#CDBFB2"/>
+          <text x="205" y="444" text-anchor="middle" font-size="13" fill="#1E1C1A">Supplier</text><text x="205" y="462" text-anchor="middle" font-size="13" fill="#1E1C1A">B</text>
+          <rect x="254" y="416" width="86" height="64" fill="#fff" stroke="#1E1C1A" stroke-width="1.5"/>
+          <text x="297" y="444" text-anchor="middle" font-size="13" fill="#1E1C1A">Supplier C</text><text x="297" y="462" text-anchor="middle" font-size="13" font-weight="500" fill="#1E1C1A">Selected</text>
+
+          <path d="M64 45H22V540H297V486" fill="none" stroke="#1E1C1A" stroke-width="1.5" stroke-dasharray="7 5" marker-end="url(#ai2)"/>
+          <text x="40" y="566" font-size="13" font-weight="500" fill="#1E1C1A">Purchase order and material payment</text>
+          <text x="40" y="584" font-size="13" fill="#1E1C1A">go directly to the selected supplier</text>
+        </g>
+      </svg>
+
+      <div class="legend">
+        <span><svg viewBox="0 0 44 10" aria-hidden="true"><path d="M0 5H44" stroke="#5C3A21" stroke-width="1.5"/></svg>Consulting, communication and competitive bidding</span>
+        <span><svg viewBox="0 0 44 10" aria-hidden="true"><path d="M0 5H44" stroke="#1E1C1A" stroke-width="1.5" stroke-dasharray="7 5"/></svg>Purchase order and material payment</span>
+      </div>
+      <figcaption>
+        <p class="caption">Independent consulting. Competitive sourcing. Direct client-to-supplier transactions.</p>
+        <p class="fee">One Step is paid exclusively by the client for its consulting services. Supplier C is selected here only as an example; a project may use one supplier or split a package among several.</p>
+      </figcaption>
+    </figure>
+
+    <div class="compare">
+      <div>
+        <h3>Traditional sales process</h3>
+        <ul>
+          <li>Each sales representative works for the supplier they represent.</li>
+          <li>Each supplier interprets the scope its own way, so bids are hard to compare.</li>
+          <li>Material pricing may include estimating, sales effort and commissions.</li>
+        </ul>
+      </div>
+      <div class="us">
+        <h3>With One Step</h3>
+        <ul>
+          <li>An independent consultant works for you.</li>
+          <li>Every supplier quotes the same bid package, so bids are comparable.</li>
+          <li>You pay One Step for consulting and pay the selected suppliers directly for materials.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="closing">No material resale. No supplier commissions. Your interests first.</p>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="h-about">
+  <div class="wrap about">
+    <figure class="sheet" style="margin:0">
+      <svg viewBox="0 0 400 500" role="img" aria-label="Line drawing of an arched door casing set in elevation, with keystone, plinth blocks and dimensions">
+        <defs>
+          <pattern id="grid2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#EFE9E1" stroke-width="1"/></pattern>
+          <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#CDBFB2" stroke-width="1"/></pattern>
+        </defs>
+        <rect width="400" height="500" fill="url(#grid2)"/>
+        <text x="20" y="32" font-family="Jost,Arial,sans-serif" font-size="12" fill="#5C3A21" font-weight="500" letter-spacing="1.5">ARCHED CASING SET · ELEVATION</text>
+        <!-- floor -->
+        <path d="M30 460H370" stroke="#5C3A21" stroke-width="1.2"/>
+        <rect x="30" y="460" width="340" height="12" fill="url(#hatch)"/>
+        <!-- spring line and centre -->
+        <path d="M70 200H330" stroke="#8A7F75" stroke-width="1" stroke-dasharray="8 4 2 4"/>
+        <path d="M194 200H206M200 194V206" stroke="#6B635B" stroke-width="1"/>
+        <!-- head casing arcs: outer r110, profile r104/94/86, inner r80 -->
+        <g fill="none" stroke="#5C3A21">
+          <path d="M90 200A110 110 0 0 1 310 200" stroke-width="1.5"/>
+          <path d="M96 200A104 104 0 0 1 304 200" stroke-width=".8"/>
+          <path d="M106 200A94 94 0 0 1 294 200" stroke-width=".8"/>
+          <path d="M114 200A86 86 0 0 1 286 200" stroke-width=".8"/>
+          <path d="M120 200A80 80 0 0 1 280 200" stroke-width="1.5"/>
+        </g>
+        <!-- legs -->
+        <g fill="none" stroke="#5C3A21">
+          <path d="M90 200V420M120 200V420M280 200V420M310 200V420" stroke-width="1.5"/>
+          <path d="M96 200V420M106 200V420M114 200V420M304 200V420M294 200V420M286 200V420" stroke-width=".8"/>
+          <path d="M90 200H120M280 200H310" stroke-width=".8"/>
+        </g>
+        <!-- plinth blocks -->
+        <g fill="#fff" stroke="#5C3A21" stroke-width="1.5">
+          <rect x="84" y="420" width="42" height="40"/>
+          <rect x="274" y="420" width="42" height="40"/>
+        </g>
+        <g fill="none" stroke="#5C3A21" stroke-width=".8">
+          <rect x="90" y="426" width="30" height="28"/>
+          <rect x="280" y="426" width="30" height="28"/>
+        </g>
+        <!-- keystone -->
+        <path d="M180 80H220L213 128H187Z" fill="#fff" stroke="#5C3A21" stroke-width="1.5"/>
+        <path d="M185 86H215L209.5 122H190.5Z" fill="none" stroke="#5C3A21" stroke-width=".8"/>
+        <!-- radius -->
+        <path d="M200 200L254 146" stroke="#6B635B" stroke-width="1"/>
+        <path d="M256.6 143.4l-8.5 2.5 6 6z" fill="#6B635B"/>
+        <!-- dimensions -->
+        <g stroke="#6B635B" stroke-width="1" fill="none">
+          <path d="M120 300H280"/>
+          <path d="M44 200H80M44 460H80M56 200V460"/>
+        </g>
+        <g fill="#6B635B"><path d="M120 300l8-3v6zM280 300l-8-3v6zM56 200l-3 8h6zM56 460l-3-8h6z"/></g>
+        <!-- callout leaders -->
+        <g stroke="#6B635B" stroke-width="1" fill="none">
+          <path d="M220 84L262 60H276"/>
+          <path d="M122 122L96 96H86"/>
+          <path d="M316 446H332"/>
+        </g>
+        <g font-family="Jost,Arial,sans-serif" fill="#1E1C1A">
+          <text x="200" y="292" text-anchor="middle" font-size="13">3'-0"</text>
+          <text x="44" y="330" text-anchor="middle" font-size="13" transform="rotate(-90 44 330)">6'-8"</text>
+          <text x="226" y="188" font-size="13">R 1'-6"</text>
+          <g font-size="11" fill="#6B635B" letter-spacing=".5">
+            <text x="280" y="64">KEYSTONE</text>
+            <text x="82" y="99" text-anchor="end">HEAD CASING</text>
+            <text x="336" y="450">PLINTH</text>
+            <text x="392" y="194" text-anchor="end">SPRING LINE</text>
+          </g>
+        </g>
+      </svg>
+    </figure>
+    <div>
+      <p class="label">About the founder</p>
+      <h2 id="h-about">50+ years of hands-on industry experience.</h2>
+      <blockquote>
+        <p>“I founded One Step Millwork to give commercial builders and developers a better, more cost-effective way to specify and procure doors, mouldings and custom millwork for large-scale construction projects.”</p>
+        <p>With over 50 years of experience as a trim carpenter, business owner and millwork consultant, including thousands of hands-on installations, I bring a practical perspective to the whole process, from initial planning and product selection through final installation.</p>
+        <p>Rather than representing a single supplier, we work directly for our clients. Our supplier relationships and negotiated pricing, combined with avoiding traditional sales commissions, help offset our consulting fee. And we stay engaged through construction, helping resolve issues and supporting a successful installation.</p>
+      </blockquote>
+      <p class="sig">John Frederick<span>Founder, One Step Millwork, LLC</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="ivory" aria-labelledby="h-contact">
+  <div class="wrap contact">
+    <div>
+      <p class="label">Contact</p>
+      <h2 id="h-contact">Let's discuss your next project.</h2>
+      <p style="margin-top:20px">Planning a multifamily or commercial construction project? Let's talk about how independent millwork expertise and competitive sourcing can simplify the process and improve your procurement decisions.</p>
+      <dl>
+        <dt>Contact</dt><dd>John Frederick, Founder</dd>
+        <dt>Phone</dt><dd><a href="tel:+15026392875">502-639-2875</a></dd>
+        <dt>Email</dt><dd><a href="mailto:jfred@onestepmillwork.com">jfred@onestepmillwork.com</a></dd>
+      </dl>
+    </div>
+    <form id="f" action="https://formspree.io/f/xdezewzv" method="POST">
+      <input type="hidden" name="_subject" value="New project inquiry from the One Step Millwork website">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <div><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div>
+      <div><label for="c">Company</label><input id="c" name="company" autocomplete="organization"></div>
+      <div class="full"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div class="full"><label for="p">About your project</label><textarea id="p" name="project" placeholder="Project type, size, location and timeline"></textarea></div>
+      <div class="full"><button class="btn solid" type="submit">Discuss Your Project</button></div>
+      <p id="sent" class="full" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logo-reversed-light.svg" alt="One Step Millwork">
+    <p>One Step Millwork, LLC<br>Independent millwork consulting and sourcing</p>
+    <p class="fine">One Step Millwork is not a manufacturer, distributor or reseller. Clients purchase materials directly from their selected suppliers.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const f = document.getElementById('f');
+  const out = document.getElementById('sent');
+  const btn = f.querySelector('button[type=submit]');
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    out.textContent = 'Sending…';
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      f.reset();
+      out.textContent = "Thanks, we'll be in touch.";
+    } catch (err) {
+      out.textContent = 'Sorry, your message could not be sent. Please email jfred@onestepmillwork.com or call 502-639-2875.';
+    } finally {
+      btn.disabled = false;
+    }
+  });
+}
+</script>
+</body>
+</html>
