@@ -114,3 +114,6 @@ footer img{width:250px;height:auto;display:block}
 footer p{margin:0;font-size:15px;line-height:1.8}
 footer .fine{width:100%;border-top:1px solid rgba(247,244,238,.2);padding-top:20px;font-size:13px;color:#CDBFB2}
 footer a{color:var(--ivory)}
+.about .portrait{max-width:440px}
+.about .portrait img{display:block;width:100%;height:auto;border-radius:2px}
+@media(max-width:860px){.about .portrait{max-width:340px}}
